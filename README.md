@@ -3,7 +3,7 @@ Token-based Authentication with React and DRF
 
 ## Quickstart
 ```
-git clone https://github.com/bluearcontech/Django-React-Start.git your_app
+git clone your_app
 cd your_app
 create virtual environment
 
